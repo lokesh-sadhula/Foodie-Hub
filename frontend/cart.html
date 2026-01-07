@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite - Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-brand">🍔 QuickBite</h2>
+            <div class="nav-links">
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="cart.html" class="nav-link active">
+                    Cart <span id="cartCount" class="cart-badge">0</span>
+                </a>
+                <button onclick="logout()" class="btn btn-logout">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1 class="page-title">Your Cart</h1>
+
+        <!-- Cart Items Container -->
+        <div id="cartContainer">
+            <!-- Cart items will be dynamically loaded here -->
+        </div>
+
+        <!-- Empty Cart Message (shown when cart is empty) -->
+        <div id="emptyCart" class="empty-cart" style="display: none;">
+            <p class="empty-message">🛒 Your cart is empty</p>
+            <a href="menu.html" class="btn btn-primary">Browse Menu</a>
+        </div>
+
+        <!-- Cart Summary (shown when items exist) -->
+        <div id="cartSummary" class="cart-summary" style="display: none;">
+            <div class="summary-row">
+                <span class="summary-label">Total Items:</span>
+                <span id="totalItems" class="summary-value">0</span>
+            </div>
+            <div class="summary-row total-row">
+                <span class="summary-label">Total Price:</span>
+                <span id="totalPrice" class="summary-value">₹0</span>
+            </div>
+            <button onclick="placeOrder()" class="btn btn-success btn-large">
+                Place Order (Cash on Delivery)
+            </button>
+        </div>
+    </div>
+
+    <!-- Link JavaScript file -->
+    <script src="js/app.js"></script>
+</body>
+</html>
